@@ -1,0 +1,12 @@
+{
+  "name": "siddique-smm-panel",
+  "version": "1.0.0",
+  "description": "Free SMM Panel by Siddique Nawab using Node.js and Express",
+  "main": "app.js",
+  "scripts": {
+    "start": "node app.js"
+  },
+  "dependencies": {
+    "express": "^4.18.2"
+  }
+}
